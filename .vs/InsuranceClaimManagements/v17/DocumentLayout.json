@@ -1,0 +1,645 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB57A747-1DA4-49C6-994F-2EDBD51DD868}|InsuranceClaimManagements\\InsuranceClaimManagements.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\insuranceclaimmanagements\\controllers\\claimcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB57A747-1DA4-49C6-994F-2EDBD51DD868}|InsuranceClaimManagements\\InsuranceClaimManagements.csproj|solutionrelative:insuranceclaimmanagements\\controllers\\claimcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB57A747-1DA4-49C6-994F-2EDBD51DD868}|InsuranceClaimManagements\\InsuranceClaimManagements.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\insuranceclaimmanagements\\controllers\\claimapprovalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB57A747-1DA4-49C6-994F-2EDBD51DD868}|InsuranceClaimManagements\\InsuranceClaimManagements.csproj|solutionrelative:insuranceclaimmanagements\\controllers\\claimapprovalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\repos\\adminrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\adminrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\repos\\claimapprovalrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\claimapprovalrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\interfaces\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\context\\insurancedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\context\\insurancedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\bll\\services\\claimdocumentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|solutionrelative:bll\\services\\claimdocumentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\bll\\services\\claimapprovalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|solutionrelative:bll\\services\\claimapprovalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\bll\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|solutionrelative:bll\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\bll\\dtos\\claimfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\claimfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\bll\\dtos\\claimdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\claimdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\bll\\dtos\\claimdocumentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\claimdocumentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\bll\\dtos\\claimapprovaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\claimapprovaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\bll\\dtos\\adminlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\adminlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|d:\\!0th semester class materials\\.net\\insuranceclaimmanagements\\bll\\utilities\\emailsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|solutionrelative:bll\\utilities\\emailsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\bll\\utilities\\emailhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|solutionrelative:bll\\utilities\\emailhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\bll\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|solutionrelative:bll\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\bll\\services\\claimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|solutionrelative:bll\\services\\claimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\repos\\claimdocumentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\claimdocumentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\repos\\claimrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\claimrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\models\\enums\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\models\\enums\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\models\\claimapproval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\models\\claimapproval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\migrations\\202506260534320_initdb1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\202506260534320_initdb1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB57A747-1DA4-49C6-994F-2EDBD51DD868}|InsuranceClaimManagements\\InsuranceClaimManagements.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\insuranceclaimmanagements\\controllers\\defaultadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB57A747-1DA4-49C6-994F-2EDBD51DD868}|InsuranceClaimManagements\\InsuranceClaimManagements.csproj|solutionrelative:insuranceclaimmanagements\\controllers\\defaultadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\migrations\\202506260428343_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\202506260428343_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB57A747-1DA4-49C6-994F-2EDBD51DD868}|InsuranceClaimManagements\\InsuranceClaimManagements.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\insuranceclaimmanagements\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AB57A747-1DA4-49C6-994F-2EDBD51DD868}|InsuranceClaimManagements\\InsuranceClaimManagements.csproj|solutionrelative:insuranceclaimmanagements\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB57A747-1DA4-49C6-994F-2EDBD51DD868}|InsuranceClaimManagements\\InsuranceClaimManagements.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\insuranceclaimmanagements\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB57A747-1DA4-49C6-994F-2EDBD51DD868}|InsuranceClaimManagements\\InsuranceClaimManagements.csproj|solutionrelative:insuranceclaimmanagements\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\repos\\repo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\repo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\repos\\policyrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\policyrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\models\\policy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\models\\policy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\models\\claimdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\models\\claimdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\models\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\models\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7722F2AB-E68E-484D-81B2-FA70480C825E}|BLL\\BLL.csproj|solutionrelative:bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF824C2F-BAF4-4203-A283-94B6F6AB6ABD}|DAL\\DAL.csproj|solutionrelative:dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InsuranceDbContext.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Context\\InsuranceDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\Context\\InsuranceDbContext.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Context\\InsuranceDbContext.cs",
+              "RelativeToolTip": "DAL\\Context\\InsuranceDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T20:34:39.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IRepo.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Interfaces\\IRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IRepo.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Interfaces\\IRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:18:18.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Admin.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Models\\Admin.cs",
+              "RelativeToolTip": "DAL\\Models\\Admin.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T04:13:29.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClaimApprovalRepo.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Repos\\ClaimApprovalRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\ClaimApprovalRepo.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Repos\\ClaimApprovalRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\ClaimApprovalRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:22:39.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminRepo.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Repos\\AdminRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\AdminRepo.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Repos\\AdminRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\AdminRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T04:16:21.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClaimApprovalController.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\InsuranceClaimManagements\\Controllers\\ClaimApprovalController.cs",
+              "RelativeDocumentMoniker": "InsuranceClaimManagements\\Controllers\\ClaimApprovalController.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\InsuranceClaimManagements\\Controllers\\ClaimApprovalController.cs",
+              "RelativeToolTip": "InsuranceClaimManagements\\Controllers\\ClaimApprovalController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:39:05.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClaimController.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\InsuranceClaimManagements\\Controllers\\ClaimController.cs",
+              "RelativeDocumentMoniker": "InsuranceClaimManagements\\Controllers\\ClaimController.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\InsuranceClaimManagements\\Controllers\\ClaimController.cs",
+              "RelativeToolTip": "InsuranceClaimManagements\\Controllers\\ClaimController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:58:43.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClaimDocumentService.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Services\\ClaimDocumentService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\ClaimDocumentService.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Services\\ClaimDocumentService.cs",
+              "RelativeToolTip": "BLL\\Services\\ClaimDocumentService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:35:13.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClaimApprovalService.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Services\\ClaimApprovalService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\ClaimApprovalService.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Services\\ClaimApprovalService.cs",
+              "RelativeToolTip": "BLL\\Services\\ClaimApprovalService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:32:25.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Services\\AdminService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\AdminService.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Services\\AdminService.cs",
+              "RelativeToolTip": "BLL\\Services\\AdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T05:13:55.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ClaimFilterDTO.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\DTOs\\ClaimFilterDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\ClaimFilterDTO.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\DTOs\\ClaimFilterDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\ClaimFilterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T16:01:52.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClaimDTO.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\DTOs\\ClaimDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\ClaimDTO.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\DTOs\\ClaimDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\ClaimDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T18:30:12.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ClaimDocumentDTO.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\DTOs\\ClaimDocumentDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\ClaimDocumentDTO.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\DTOs\\ClaimDocumentDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\ClaimDocumentDTO.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:31:43.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ClaimApprovalDTO.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\DTOs\\ClaimApprovalDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\ClaimApprovalDTO.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\DTOs\\ClaimApprovalDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\ClaimApprovalDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:31:04.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminLoginDto.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\DTOs\\AdminLoginDto.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\AdminLoginDto.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\DTOs\\AdminLoginDto.cs",
+              "RelativeToolTip": "BLL\\DTOs\\AdminLoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T04:14:45.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmailSetting.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Utilities\\EmailSetting.cs",
+              "RelativeDocumentMoniker": "BLL\\Utilities\\EmailSetting.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Utilities\\EmailSetting.cs",
+              "RelativeToolTip": "BLL\\Utilities\\EmailSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:35:27.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EmailHelper.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Utilities\\EmailHelper.cs",
+              "RelativeDocumentMoniker": "BLL\\Utilities\\EmailHelper.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Utilities\\EmailHelper.cs",
+              "RelativeToolTip": "BLL\\Utilities\\EmailHelper.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:14:35.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\EmailService.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Services\\EmailService.cs",
+              "RelativeToolTip": "BLL\\Services\\EmailService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:29:46.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ClaimService.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Services\\ClaimService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\ClaimService.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Services\\ClaimService.cs",
+              "RelativeToolTip": "BLL\\Services\\ClaimService.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwDAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T16:05:29.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ClaimDocumentRepo.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Repos\\ClaimDocumentRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\ClaimDocumentRepo.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Repos\\ClaimDocumentRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\ClaimDocumentRepo.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:23:11.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ClaimRepo.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Repos\\ClaimRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\ClaimRepo.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Repos\\ClaimRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\ClaimRepo.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T18:18:29.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Enum.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Models\\Enums\\Enum.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Enums\\Enum.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Models\\Enums\\Enum.cs",
+              "RelativeToolTip": "DAL\\Models\\Enums\\Enum.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T19:11:43.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ClaimApproval.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Models\\ClaimApproval.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\ClaimApproval.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Models\\ClaimApproval.cs",
+              "RelativeToolTip": "DAL\\Models\\ClaimApproval.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwCQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T20:12:38.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "202506260534320_InitDb1.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Migrations\\202506260534320_InitDb1.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\202506260534320_InitDb1.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Migrations\\202506260534320_InitDb1.cs",
+              "RelativeToolTip": "DAL\\Migrations\\202506260534320_InitDb1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T05:34:35.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DefaultAdminController.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\InsuranceClaimManagements\\Controllers\\DefaultAdminController.cs",
+              "RelativeDocumentMoniker": "InsuranceClaimManagements\\Controllers\\DefaultAdminController.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\InsuranceClaimManagements\\Controllers\\DefaultAdminController.cs",
+              "RelativeToolTip": "InsuranceClaimManagements\\Controllers\\DefaultAdminController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T05:12:15.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "202506260428343_InitDb.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Migrations\\202506260428343_InitDb.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\202506260428343_InitDb.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Migrations\\202506260428343_InitDb.cs",
+              "RelativeToolTip": "DAL\\Migrations\\202506260428343_InitDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T04:28:38.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\InsuranceClaimManagements\\Web.config",
+              "RelativeDocumentMoniker": "InsuranceClaimManagements\\Web.config",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\InsuranceClaimManagements\\Web.config",
+              "RelativeToolTip": "InsuranceClaimManagements\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-06-23T18:48:47.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\InsuranceClaimManagements\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "InsuranceClaimManagements\\Controllers\\TestController.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\InsuranceClaimManagements\\Controllers\\TestController.cs",
+              "RelativeToolTip": "InsuranceClaimManagements\\Controllers\\TestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T18:10:30.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Repo.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Repos\\Repo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\Repo.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Repos\\Repo.cs",
+              "RelativeToolTip": "DAL\\Repos\\Repo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T18:18:43.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PolicyRepo.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Repos\\PolicyRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\PolicyRepo.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Repos\\PolicyRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\PolicyRepo.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:21:30.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Policy.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Models\\Policy.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Policy.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Models\\Policy.cs",
+              "RelativeToolTip": "DAL\\Models\\Policy.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAwwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T20:09:40.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Customer.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Models\\Customer.cs",
+              "RelativeToolTip": "DAL\\Models\\Customer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T20:02:42.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ClaimDocument.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Models\\ClaimDocument.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\ClaimDocument.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Models\\ClaimDocument.cs",
+              "RelativeToolTip": "DAL\\Models\\ClaimDocument.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA7wCQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T20:13:28.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Claim.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Models\\Claim.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Claim.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Models\\Claim.cs",
+              "RelativeToolTip": "DAL\\Models\\Claim.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAA2wC0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T03:39:56.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\App.config",
+              "RelativeDocumentMoniker": "DAL\\App.config",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\App.config",
+              "RelativeToolTip": "DAL\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-06-24T20:06:26.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Class1.cs",
+              "RelativeDocumentMoniker": "BLL\\Class1.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\BLL\\Class1.cs",
+              "RelativeToolTip": "BLL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T18:24:46.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\Configuration.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "DAL\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T20:30:45.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Class1.cs",
+              "RelativeDocumentMoniker": "DAL\\Class1.cs",
+              "ToolTip": "D:\\!0th Semester Class Materials\\.Net\\InsuranceClaimManagements\\DAL\\Class1.cs",
+              "RelativeToolTip": "DAL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T18:25:22.786Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
